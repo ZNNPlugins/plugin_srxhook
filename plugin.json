@@ -1,0 +1,12 @@
+{
+  "id": "srxhook",
+  "name": "srx_hook",
+  "abis": [
+    "arm64-v8a",
+    "x86_64"
+  ],
+  "kinds": [
+    "plt"
+  ],
+  "backendAbi": 4
+}

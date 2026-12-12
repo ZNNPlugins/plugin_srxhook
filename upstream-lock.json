@@ -1,0 +1,7 @@
+[
+  {
+    "path": "src/external/srx_hook/srx_hook",
+    "url": "https://github.com/Kindness-Kismet/srx_hook.git",
+    "commit": "481c45ac2ab10c2a5f15c4fad91485d4639b8dc5"
+  }
+]

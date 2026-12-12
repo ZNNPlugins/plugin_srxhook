@@ -1,0 +1,3 @@
+[submodule "src/external/srx_hook/srx_hook"]
+	path = src/external/srx_hook/srx_hook
+	url = https://github.com/Kindness-Kismet/srx_hook.git
